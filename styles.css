@@ -1,0 +1,11 @@
+body { background-color: yellowgreen;
+    font-family: "Arial", sans-serif;
+    color: blanchedalmond; }
+
+  p {
+      font-size: smaller; 
+    }
+
+img {
+  border: dashed red;
+}
